@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Rose 777 — Premium Gul Do'koni | Jizzax</title>
+  <meta name="description" content="Red Rose 777 — Jizzaxdagi premium gul do'koni. Yangi atirgullar, mualliflik buketlari, sovg'a qutilari, korzinkalar va tezkor online dostavka." />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Kirish animatsiyasi: O'rtada katta logo aylanib yo'q bo'lib ketadi -->
+  <div id="intro-splash" class="intro-splash" aria-label="Red Rose 777 kirish animatsiyasi">
+    <div class="intro-aurora"></div>
+    <div class="intro-ring intro-ring-outer"></div>
+    <div class="intro-ring intro-ring-inner"></div>
+    <div class="intro-logo-wrap">
+      <img src="assets/images/logo.jpg" alt="Red Rose Flowers Boutique Logo" class="intro-logo-img" />
+      <div class="intro-shine"></div>
+    </div>
+    <div class="intro-brand-text">
+      <span class="intro-kicker">FLOWERS BOUTIQUE • JIZZAX</span>
+      <h1>Red Rose 777</h1>
+    </div>
+    <button id="skip-intro" class="skip-intro-btn" type="button">O'tkazib yuborish →</button>
+  </div>
+
+  <!-- Yengil uchib tushuvchi gul barglari (Canvas) -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Yuqori navigatsiya -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Red Rose 777 bosh sahifa">
+        <div class="brand-logo-ring">
+          <img src="assets/images/logo.jpg" alt="Red Rose logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Red Rose 777</span>
+          <span class="brand-sub">Jizzax • Premium Buketlar</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <a href="#catalog">Katalog</a>
+        <a href="#videos">Videolar</a>
+        <a href="#delivery">Online Dostavka</a>
+        <a href="#contacts">Manzil & Aloqa</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+998952627800" class="header-phone" title="Qo'ng'iroq qilish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(95) 262-78-00</span>
+        </a>
+        <button id="cart-open-btn" class="cart-btn" type="button" aria-label="Savatni ochish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Savat</span>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobil menyu -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <a href="#catalog" class="mobile-link">Katalog & Narxlar</a>
+    <a href="#videos" class="mobile-link">Video & Reels</a>
+    <a href="#delivery" class="mobile-link">Online Dostavka</a>
+    <a href="#contacts" class="mobile-link">Manzil & Aloqa</a>
+    <div class="mobile-socials">
+      <a href="tel:+998912087800" class="btn btn-gold">+998 91 208-78-00</a>
+      <a href="tel:+998952627800" class="btn btn-outline">+998 95 262-78-00</a>
+      <a href="https://t.me/red_rose_n1" target="_blank" rel="noopener" class="btn btn-outline">Telegram Guruh</a>
+      <a href="https://www.instagram.com/redd_rose_777/" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+    </div>
+  </div>
+
+  <!-- Hero qismi -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal-up">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          Jizzax • Stansiya bozori, Tillachilar ko'chasi
+        </div>
+        <h1 class="hero-title">
+          His-tuyg'ularni <em>jonli gullar</em> orqali izhor eting
+        </h1>
+        <p class="hero-desc">
+          <strong>Red Rose 777</strong> — har bir bayram, to'y, tug'ilgan kun va kutilmagan sovg'alar uchun saralangan yangi atirgullar, mualliflik buketlari, pashminali guldastalar, ayiqchali qutilar va tezkor online dostavka.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-crimson">
+            <span>Gullar katalogini ko'rish</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <button id="hero-delivery-btn" class="btn btn-gold" type="button">
+            Online Dostavka buyurtma
+          </button>
+          <button id="replay-intro-btn" class="btn btn-ghost" type="button" title="Kirish animatsiyasini qayta ko'rish">
+            ↻ Intro animatsiya
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong class="counter" data-target="40200">40.2K+</strong>
+            <span>Instagram obunachilar</span>
+          </div>
+          <div class="stat-item">
+            <strong class="counter" data-target="2500">2,500+</strong>
+            <span>Tayyorlangan guldastalar</span>
+          </div>
+          <div class="stat-item">
+            <strong>45 daq</strong>
+            <span>Jizzax bo'ylab yetkazish</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase reveal-scale">
+        <div class="hero-card-stack">
+          <div class="hero-main-frame">
+            <img id="hero-slide-img" src="assets/images/50roses_1100k.png" alt="50 tali pushti-oq atirgullar buketi" />
+            <div class="hero-frame-overlay">
+              <span class="hero-frame-tag" id="hero-slide-tag">Hit savdo • 50 ta atirgul</span>
+              <div class="hero-frame-bottom">
+                <div>
+                  <h3 id="hero-slide-title">50 tali Ikki Rangli Atirgullar</h3>
+                  <p id="hero-slide-price">1 100 000 so'm</p>
+                </div>
+                <button id="hero-quick-order" class="btn btn-mini-gold" type="button">Buyurtma</button>
+              </div>
+            </div>
+          </div>
+          <div class="hero-floating-badge badge-top">
+            <img src="assets/images/logo.jpg" alt="Red Rose" />
+            <div>
+              <strong>@redd_rose_777</strong>
+              <span>Har kuni yangi gullar</span>
+            </div>
+          </div>
+          <div class="hero-floating-badge badge-bottom">
+            <span class="badge-icon">🚚</span>
+            <div>
+              <strong>Tezkor Dostavka</strong>
+              <span>Jizzax shahar va atrofi</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-thumbs" id="hero-thumbs"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Afzalliklar -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">🌹</div>
+        <div>
+          <h3>100% Tirik va Yangi Gullar</h3>
+          <p>Har kuni yangi keltirilgan golland va mahalliy sara atirgullar.</p>
+        </div>
+      </div>
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">📸</div>
+        <div>
+          <h3>3-4 Rakursda Real Rasmlar</h3>
+          <p>Telegram (@red_rose_n1) va Instagramdagi haqiqiy ishlarimiz.</p>
+        </div>
+      </div>
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">🎁</div>
+        <div>
+          <h3>Byudjetingizga Moslash</h3>
+          <p>Istalgan rang, harf kompozitsiyasi, pashmina yoki shokolad savati.</p>
+        </div>
+      </div>
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">📞</div>
+        <div>
+          <h3>To'g'ridan-to'g'ri Florist</h3>
+          <p>Elyor bilan Telegram yoki telefon orqali tezkor kelishuv.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asosiy Katalog -->
+  <section id="catalog" class="catalog-section">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div>
+          <span class="section-kicker">TELEGRAM & INSTAGRAM KATALOGI</span>
+          <h2 class="section-title">Red Rose 777 Gullari va Narxlari</h2>
+          <p class="section-subtitle">
+            Har bir gul kartochkasida <strong>3–4 ta rasmlarni</strong> almashtirib ko'rishingiz mumkin. Narxlar guruhimizdagi (@red_rose_n1) real javoblar asosida ko'rsatilgan.
+          </p>
+        </div>
+        <div class="catalog-note">
+          <span>💡</span>
+          <span>Jonli gullar narxi mavsum va sortiga qarab yangilanishi mumkin — florist bilan buyurtmada aniqlashtiriladi.</span>
+        </div>
+      </div>
+
+      <!-- Qidiruv va Filtrlar -->
+      <div class="catalog-controls reveal-up">
+        <div class="category-tabs" id="category-tabs" role="tablist">
+          <button class="cat-tab active" data-cat="all" type="button">Barchasi</button>
+          <button class="cat-tab" data-cat="bouquets" type="button">Premium Buketlar</button>
+          <button class="cat-tab" data-cat="boxes" type="button">Qutida & Ayiqchali</button>
+          <button class="cat-tab" data-cat="baskets" type="button">Korzinka & Sovg'a</button>
+          <button class="cat-tab" data-cat="chrys" type="button">Xrizantema & Gerbera</button>
+          <button class="cat-tab" data-cat="singles" type="button">Dona Gullar & Mini</button>
+        </div>
+
+        <div class="search-sort-wrap">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="search-input" type="search" placeholder="Gul nomi, rang yoki narx bo'yicha qidiring..." />
+          </div>
+          <select id="sort-select" aria-label="Saralash">
+            <option value="featured">Tavsiya etilgan</option>
+            <option value="price-asc">Arzonidan qimmatiga</option>
+            <option value="price-desc">Qimmatidan arzoniga</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Mahsulotlar panjarasi -->
+      <div id="catalog-grid" class="catalog-grid"></div>
+      <div id="empty-state" class="empty-state hidden">
+        <p>Qidiruv bo'yicha gul topilmadi. Barcha gullarni ko'rish uchun filtrni tozalang.</p>
+        <button id="reset-filters-btn" class="btn btn-crimson" type="button">Hammasini ko'rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video & Motion Reels Galereyasi -->
+  <section id="videos" class="video-section">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div>
+          <span class="section-kicker">REELS & VIDEO LAVHALAR</span>
+          <h2 class="section-title">Gullarimiz Jonli Harakatda</h2>
+          <p class="section-subtitle">
+            Instagram (@redd_rose_777) va Telegram (@red_rose_n1) dagi eng mashhur gul videolari va aksiya lavhalari. Istalgan kartani bosing — jonli harakatli ko'rish oynasi ochiladi.
+          </p>
+        </div>
+        <div class="video-links-head">
+          <a href="https://www.instagram.com/redd_rose_777/reels/" target="_blank" rel="noopener" class="btn btn-outline-light">Instagram Reels</a>
+          <a href="https://t.me/red_rose_n1" target="_blank" rel="noopener" class="btn btn-gold">Telegram Videolar (200+)</a>
+        </div>
+      </div>
+
+      <div id="video-grid" class="video-grid"></div>
+    </div>
+  </section>
+
+  <!-- Maxsus Buyurtma va Online Dostavka -->
+  <section id="delivery" class="delivery-section">
+    <div class="container delivery-grid">
+      <div class="delivery-info reveal-up">
+        <span class="section-kicker">ONLINE DOSTAVKA • JIZZAX</span>
+        <h2 class="section-title">Uydan Chiqmasdan Tezkor Buyurtma Bering</h2>
+        <p class="section-subtitle">
+          Sevimli insoningizni xursand qilish uchun gulni tanlang, manzil va tabrik so'zingizni yozing — kuryerlarimiz Jizzax bo'ylab ehtiyotkorlik bilan yetkazib beradi.
+        </p>
+
+        <div class="delivery-steps">
+          <div class="d-step">
+            <span>01</span>
+            <div>
+              <h4>Gul va rasmni tanlang</h4>
+              <p>Katalogdan tayyor buketni savatga qo'shing yoki byudjetingizni yozing.</p>
+            </div>
+          </div>
+          <div class="d-step">
+            <span>02</span>
+            <div>
+              <h4>Manzil va vaqtni kiriting</h4>
+              <p>Yetkazib berish hududi, sana, soat va qabul qiluvchi raqamini belgilang.</p>
+            </div>
+          </div>
+          <div class="d-step">
+            <span>03</span>
+            <div>
+              <h4>Foto-hisobot va Dostavka</h4>
+              <p>Tayyor buket rasmi sizga Telegramda yuboriladi va manzilga eltib beriladi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="delivery-policy-box">
+          <strong>Muhim eslatma (@red_rose_n1 dan):</strong>
+          <ul>
+            <li>✅ Tirik yangi atirgullar, pashminali (ro'molli) buketlar, ayiqcha va shokoladli savatlar tayyorlanadi.</li>
+            <li>✅ Sizning byudjetingizga qarab individual kompozitsiya yig'ib beriladi.</li>
+            <li>❌ Pulli guldasta (kupyuradan gul) yasalmaydi.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- To'g'ridan-to'g'ri Online Buyurtma Formasi -->
+      <div class="delivery-form-card reveal-scale">
+        <div class="form-card-head">
+          <h3>Online Dostavka Buyurtma</h3>
+          <span id="form-cart-summary" class="form-cart-pill">Savatda: 0 ta gul</span>
+        </div>
+        <form id="delivery-form" class="delivery-form">
+          <div class="form-row">
+            <label>
+              <span>Ismingiz *</span>
+              <input type="text" id="cust-name" required placeholder="Masalan: Jasur" />
+            </label>
+            <label>
+              <span>Telefon raqamingiz *</span>
+              <input type="tel" id="cust-phone" required placeholder="+998 90 123 45 67" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Yetkazib berish hududi</span>
+              <select id="delivery-zone">
+                <option value="Jizzax markazi (25 000 so'm)" data-fee="25000">Jizzax shahar markazi (+25 000 so'm)</option>
+                <option value="Stansiya bozori atrofi (15 000 so'm)" data-fee="15000">Stansiya bozori atrofi (+15 000 so'm)</option>
+                <option value="Tumanlar / Maxsus manzil (kelishiladi)" data-fee="0">Jizzax tumanlari (kelishiladi)</option>
+                <option value="Do'kondan olib ketish (0 so'm)" data-fee="0">Do'kondan o'zim olib ketaman (Bepul)</option>
+              </select>
+            </label>
+            <label>
+              <span>Yetkazish vaqti</span>
+              <select id="delivery-time">
+                <option value="Tezkor (1 soat ichida)">Tezkor (45–60 daqiqa ichida)</option>
+                <option value="Bugun kunduzi">Bugun kunduzi</option>
+                <option value="Bugun kechqurun">Bugun kechqurun</option>
+                <option value="Ertaga ertalab">Ertaga ertalab</option>
+                <option value="Maxsus sana (izohda)">Maxsus sana (izohga yozaman)</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            <span>Aniq manzil (ko'cha, uy, mo'ljal)</span>
+            <input type="text" id="delivery-address" placeholder="Masalan: Mustaqillik ko'chasi, 14-uy..." />
+          </label>
+
+          <label>
+            <span>Tanlangan gul / Byudjet va tabrik xati</span>
+            <textarea id="delivery-note" rows="3" placeholder="Masalan: 50 tali pushti atirgul yoki 500 mingga chiroyli buket. Otkritkaga: Tug'ilgan kuningiz bilan!"></textarea>
+          </label>
+
+          <div class="payment-methods">
+            <span>To'lov turi:</span>
+            <label class="radio-chip"><input type="radio" name="pay" value="Click / Payme" checked /> Click / Payme</label>
+            <label class="radio-chip"><input type="radio" name="pay" value="Kuryerga naqd" /> Kuryerga naqd</label>
+            <label class="radio-chip"><input type="radio" name="pay" value="Do'konda to'lov" /> Do'konda</label>
+          </div>
+
+          <div class="order-total-bar">
+            <span>Jami taxminiy summa:</span>
+            <strong id="order-total-display">Kelishiladi</strong>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-crimson btn-full">
+              Buyurtma berish
+            </button>
+            <div class="form-secondary-actions">
+              <button type="button" id="copy-order-btn" class="btn btn-outline">Buyurtma matnini nusxalash</button>
+              <a href="tel:+998912087800" class="btn btn-gold">Qo'ng'iroq: 91 208-78-00</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manzil & Aloqa -->
+  <section id="contacts" class="contacts-section">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div>
+          <span class="section-kicker">BIZ BILAN BOG'LANING</span>
+          <h2 class="section-title">Manzil, Telefon va Ijtimoiy Tarmoqlar</h2>
+        </div>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="contact-card reveal-up">
+          <div class="c-icon">📞</div>
+          <h3>Telefon Raqamlar</h3>
+          <p>Florist bilan tezkor bog'lanish va buyurtma:</p>
+          <a href="tel:+998912087800" class="contact-link">+998 91 208 78 00</a>
+          <a href="tel:+998952627800" class="contact-link">+998 95 262 78 00</a>
+          <span class="contact-meta">Florist: Elyor Polatov</span>
+        </div>
+
+        <div class="contact-card reveal-up">
+          <div class="c-icon">✈️</div>
+          <h3>Telegram</h3>
+          <p>Guruhdagi barcha yangi gullar va shaxsiy buyurtma:</p>
+          <a href="https://t.me/red_rose_n1" target="_blank" rel="noopener" class="contact-link">t.me/red_rose_n1 (Guruh)</a>
+          <a href="https://t.me/Elyor7800" target="_blank" rel="noopener" class="contact-link">t.me/Elyor7800 (Florist)</a>
+          <span class="contact-meta">760+ faol a'zolar</span>
+        </div>
+
+        <div class="contact-card reveal-up">
+          <div class="c-icon">📸</div>
+          <h3>Instagram</h3>
+          <p>Har kungi Reels videolar, kelin gullar va mijozlar fikri:</p>
+          <a href="https://www.instagram.com/redd_rose_777/" target="_blank" rel="noopener" class="contact-link">@redd_rose_777</a>
+          <span class="contact-meta">40.2K+ obunachi • Jizzax</span>
+        </div>
+
+        <div class="contact-card reveal-up">
+          <div class="c-icon">📍</div>
+          <h3>Do'kon Manzili</h3>
+          <p>Stansiya bozori, Tillachilar ko'chasi</p>
+          <p class="contact-meta">Yandex Navigator: <strong>Toshkent, 52</strong></p>
+          <a href="https://yandex.uz/maps/?text=Jizzax%20Stansiya%20bozori%20Tillachilar%20Toshkent%2052" target="_blank" rel="noopener" class="btn btn-mini-gold">Yandex Xaritada Ochish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo.jpg" alt="Red Rose logo" />
+        <div>
+          <strong>Red Rose 777</strong>
+          <p>Jizzax • Stansiya bozori, Tillachilar ko'chasi • Yandex: Toshkent, 52</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://t.me/red_rose_n1" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://www.instagram.com/redd_rose_777/" target="_blank" rel="noopener">Instagram</a>
+        <a href="tel:+998952627800">+998 95 262-78-00</a>
+        <a href="tel:+998912087800">+998 91 208-78-00</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Suzuvchi tezkor aloqa tugmalari -->
+  <div class="floating-dock">
+    <a href="https://t.me/Elyor7800" target="_blank" rel="noopener" class="dock-btn dock-tg" title="Telegramda yozish">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/redd_rose_777/" target="_blank" rel="noopener" class="dock-btn dock-ig" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="tel:+998912087800" class="dock-btn dock-call" title="Qo'ng'iroq qilish">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
+
+  <!-- Savat yon oynasi (Cart Drawer) -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <div class="cart-panel">
+      <div class="cart-head">
+        <h3>Tanlangan Gullar Savati</h3>
+        <button id="cart-close-btn" class="icon-close" type="button" aria-label="Yopish">✕</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-foot">
+        <div class="cart-total-row">
+          <span>Gullar summasi:</span>
+          <strong id="cart-subtotal">0 so'm</strong>
+        </div>
+        <button id="cart-checkout-btn" class="btn btn-crimson btn-full" type="button">
+          Online Dostavka Rasmiylashtirish
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Gul Galereyasi Modali (3-4 rasm va batafsil ma'lumot) -->
+  <div id="product-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <button id="modal-close" class="icon-close modal-close-btn" type="button" aria-label="Yopish">✕</button>
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-main-img-wrap">
+            <img id="modal-main-img" src="" alt="" />
+            <button id="modal-prev-img" class="gallery-nav prev" type="button" aria-label="Oldingi rasm">‹</button>
+            <button id="modal-next-img" class="gallery-nav next" type="button" aria-label="Keyingi rasm">›</button>
+            <span id="modal-img-counter" class="img-counter">1 / 4</span>
+          </div>
+          <div id="modal-thumbs" class="modal-thumbs"></div>
+        </div>
+        <div class="modal-info">
+          <span id="modal-cat" class="modal-kicker"></span>
+          <h3 id="modal-title"></h3>
+          <div id="modal-price" class="modal-price"></div>
+          <p id="modal-desc" class="modal-desc"></p>
+          <div id="modal-source-note" class="modal-source"></div>
+          <div class="modal-actions">
+            <button id="modal-add-cart" class="btn btn-crimson btn-full" type="button">Savatga Qo'shish</button>
+            <button id="modal-order-now" class="btn btn-gold btn-full" type="button">Hoziroq Online Dostavka</button>
+            <a href="tel:+998952627800" class="btn btn-outline btn-full">Telefon: +998 95 262-78-00</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Reel Modali -->
+  <div id="video-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="video-backdrop"></div>
+    <div class="video-modal-card">
+      <button id="video-close" class="icon-close modal-close-btn" type="button" aria-label="Yopish">✕</button>
+      <div class="video-stage" id="video-stage">
+        <video id="real-video-player" class="hidden" controls playsinline></video>
+        <div id="motion-reel-stage" class="motion-reel-stage">
+          <img id="reel-slide-img" src="" alt="Reel frame" />
+          <div class="reel-caption-bar">
+            <span id="reel-badge" class="reel-badge">REEL</span>
+            <h4 id="reel-title"></h4>
+            <p id="reel-desc"></p>
+          </div>
+          <div class="reel-progress-bars" id="reel-progress-bars"></div>
+        </div>
+      </div>
+      <div class="video-modal-foot">
+        <a id="reel-external-link" href="https://t.me/red_rose_n1" target="_blank" rel="noopener" class="btn btn-gold">Asl videoni Telegram / Instagramda ochish ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast xabarnoma -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
