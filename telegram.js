@@ -19,6 +19,16 @@ function createBot(token) {
     return Buffer.from(await r.arrayBuffer());
   }
 
+  async function sendPhoto(chatId, buffer, caption) {
+    const form = new FormData();
+    form.append("chat_id", chatId);
+    form.append("caption", caption);
+    form.append("photo", new Blob([buffer]), "gul.jpg");
+    const r = await fetch(`${API}/bot${token}/sendPhoto`, { method: "POST", body: form });
+    const json = await r.json();
+    if (!json.ok) throw new Error(`sendPhoto: ${json.description}`);
+  }
+
   // Internetdagi manzil bo'lmasa (kompyuterda sinash) long polling
   async function poll(handler) {
     await call("deleteWebhook");
@@ -37,7 +47,7 @@ function createBot(token) {
     }
   }
 
-  return { call, download, poll };
+  return { call, sendPhoto, download, poll };
 }
 
 module.exports = { createBot };
